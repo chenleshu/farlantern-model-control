@@ -1,0 +1,60 @@
+{
+  "manifestVersion": 2,
+  "id": "farlantern-model-control",
+  "publisher": "chenleshu",
+  "name": "远灯·多机AI模型总控",
+  "version": "0.12.0",
+  "description": "Monitor AI model engines across machines, view account usage, and set up signed control on supported hosts.",
+  "license": "MIT",
+  "cover": {
+    "path": "assets/screenshots/overview.png",
+    "alt": "FarLantern host overview with synthetic data"
+  },
+  "screenshots": [
+    {
+      "path": "assets/screenshots/overview.png",
+      "alt": "Local engine overview with synthetic data",
+      "theme": "light"
+    },
+    {
+      "path": "assets/screenshots/detail.png",
+      "alt": "Single host and model readings with synthetic data",
+      "theme": "light"
+    },
+    {
+      "path": "assets/screenshots/cloud.png",
+      "alt": "Account measured tokens and estimated costs with synthetic data",
+      "theme": "light"
+    },
+    {
+      "path": "assets/screenshots/combined.png",
+      "alt": "Combined engine and cloud usage view with synthetic data",
+      "theme": "dark"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.322"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    },
+    {
+      "kind": "secrets:own"
+    }
+  ],
+  "contributes": {
+    "panels": [
+      {
+        "id": "engine-monitor",
+        "title": "远灯",
+        "icon": "gauge",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  }
+}

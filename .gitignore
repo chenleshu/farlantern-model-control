@@ -1,0 +1,7 @@
+.orca/
+node_modules/
+.env*
+*.zip
+*.png
+!assets/screenshots/*.png
+*.sqlite*
