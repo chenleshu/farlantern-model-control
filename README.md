@@ -1,3 +1,18 @@
+> **Archived & Superseded by [ModelPulse (`chenleshu/model-pulse`)](https://github.com/chenleshu/model-pulse)**
+>
+> FarLantern (`chenleshu/farlantern-model-control`) has evolved and merged into our next-generation general-purpose Orca plugin: **[ModelPulse (模脉)](https://github.com/chenleshu/model-pulse)**.
+> ModelPulse brings native Orca TSX sidebar views, zero-config local engine auto-discovery, 1s dual-TPS & GPU/VRAM telemetry, unified token ledgers (with optional TokenTracker global rank & Google AI offline ledger), macOS power monitoring, compact 3-slot status bar, and signed remote engine control (`farlantern-v1` / `lifecycle-v1` compatible).
+>
+> **Migration:** Install `https://github.com/chenleshu/model-pulse` in Orca (`orca plugin install https://github.com/chenleshu/model-pulse`), migrate your node/control configuration via JSON profile import, and disable this archived plugin.
+>
+> ---
+>
+> **仓库已归档 · 已升级迁移至 [ModelPulse 模脉 (`chenleshu/model-pulse`)](https://github.com/chenleshu/model-pulse)**
+>
+> 原「远灯」插件已全面升级并整合为新一代通用 Orca 插件 **[ModelPulse（模脉）](https://github.com/chenleshu/model-pulse)**，支持原生 TSX 侧边栏、零配置本机引擎自动发现、1 秒级双指标 TPS 与 GPU/显存遥测、统一 Token 账本、可选 TokenTracker 全球月榜与 macOS 功耗监测、3 槽紧凑底栏以及兼容 `farlantern-v1` / `lifecycle-v1` 的签名远程控制。
+>
+> **迁移方式：** 请在 Orca 中安装 `https://github.com/chenleshu/model-pulse`，按需导入节点配置模板后停用本旧版插件。本仓库现已只读归档，不再接受新变更。
+
 # FarLantern — Multi-Host AI Model Control
 
 [简体中文](README.zh-CN.md)
